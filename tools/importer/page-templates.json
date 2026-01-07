@@ -1,0 +1,21 @@
+{
+  "templates": [
+    {
+      "name": "home",
+      "urls": ["https://michaelgrob.ch/frameconcept.ch/"],
+      "description": "Homepage with blog post listing in masonry grid layout",
+      "blocks": [
+        {
+          "name": "cards-blog",
+          "instances": [".posts"]
+        }
+      ]
+    },
+    {
+      "name": "blog-post",
+      "urls": ["https://michaelgrob.ch/frameconcept.ch/2021/09/30/a-seldom-opportunity/"],
+      "description": "Blog post with featured image and article content - default content only",
+      "blocks": []
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "variantName": "cards-blog",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-01-07T10:20:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://michaelgrob.ch/frameconcept.ch/",
+    "originPage": "Photography portfolio homepage",
+    "blockPosition": "main"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "comfortable",
+    "purpose": "blog-listing",
+    "imagePattern": "featured-images",
+    "structure": "image + title + excerpt"
+  },
+  "contentPattern": {
+    "structure": "masonry grid of blog posts",
+    "itemStructure": "image | linked title + excerpt paragraph",
+    "imageCount": 1,
+    "hasLinks": true
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "blog listing pages",
+      "article archive pages",
+      "portfolio galleries",
+      "news listings"
+    ],
+    "notSuitableFor": [
+      "product cards with prices",
+      "team member cards",
+      "feature highlight cards"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/frameconcept-ch/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-01-07T10:20:00.000Z"
+  }
+}
